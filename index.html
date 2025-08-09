@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <title>Grow A Garden Stock</title>
+    </head>
+    <body>
+        <div id="weatherinfo" class="weatherinfo" style="display: none;">
+            If you're seeing this, I messed up somehow.    
+        </div>
+        <ul>
+            <li><div id="weather"></div></li>
+            <li><button onclick="switchMode('seed')">Seed</button></li>
+            <li><button onclick="switchMode('gear')">Gear</button></li>
+            <li><button onclick="switchMode('egg')">Eggs</button></li>
+            <li><button onclick="switchMode('merchant')">Merchant</button></li>
+        </ul>
+        <div id="timer"></div>
+        <div id="stock"></div>
+        <script src="api.js"></script>
+        <script src="main.js"></script>
+    </body>
+</html>
